@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+## My namer is Carlos Castellanos and I am a computer science major minoring in economics at uni.
+## I enjoy learning about cybersecurity, finance, geopolitics, and everything inbetween. 
+
 <!--
 **Carloscastell04/carloscastell04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
